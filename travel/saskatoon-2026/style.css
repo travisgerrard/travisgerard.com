@@ -125,6 +125,7 @@ h2 { font-size: 4.25rem; margin-top: .7rem; }
 .gallery:last-child, .beside:last-child { margin-bottom: 0; }
 .single { max-width: 54rem; }
 .pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.sledding { max-width: calc(960px + 1.25rem); }
 .trio { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .beside {
   grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
